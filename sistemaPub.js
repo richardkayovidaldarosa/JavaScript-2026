@@ -1,0 +1,21 @@
+const readline = require('readline-sync');
+
+console.log("Sistema de acesso ao Pub do John");
+
+const nome = readline.question("Qual seu nome? ");
+const idade = readline.questionInt("Qual sua idade? ");
+
+lf (idade >= 18) {
+    console.log('Olá $(nome), sua entrada foi Autorizada. ');
+    const querBeber = readline.keyInYN("Deseja ver as bebidas? ");
+    if (querBeber){
+        console.log("Temos pepsi e coca! ");
+     } else{
+        console.log("Temos suco e água com gás!");
+     }
+} else if (idade >= 16){
+    console.log('Olá ${nome}, você precisa estar acompanhado.. ');
+
+} else{
+   console.log('Sinto muito ${nome}, apenas maiores que 16..... ');
+}
